@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/api-gateway/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/eureka-server/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/service-centros/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/service-citas/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/service-farmacia/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/service-fichas/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/service-laboratorio/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/service-medicos/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/service-notificaciones/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/service-pacientes/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/service-recursos/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/service-urgencias/src/main/java" charset="UTF-8" />
+  </component>
+</project>
